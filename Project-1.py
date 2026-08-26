@@ -9,7 +9,11 @@ def subtract():
 def multiply():
     print(x*y)
 def divide():
-    print(x/y)
+    #Modiying the divide function to avoid division by zero error
+    try:
+        print(x/y)
+    except ZeroDivisionError:
+        print("Error: Division by zero is not allowed.")
 print("Press number to perform command")
 print("1-ADD")
 print("2-Subtract")
